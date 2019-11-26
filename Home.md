@@ -1,1 +1,1 @@
-Welcome to the react-awesome-query-builder wiki!
+- [Config format](https://github.com/ukrbublik/react-awesome-query-builder/blob/master/CONFIG.adoc)
