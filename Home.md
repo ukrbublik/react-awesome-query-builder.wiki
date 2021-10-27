@@ -1,2 +1,3 @@
 - [Config format](https://github.com/ukrbublik/react-awesome-query-builder/blob/master/CONFIG.adoc)
 - [Issues with `solution` tag](https://github.com/ukrbublik/react-awesome-query-builder/issues?q=label%3Asolution+is%3Aclosed) can be used as some kind of Q&A
+- [stackoverflow](https://stackoverflow.com/search?q=react-awesome-query-builder)
