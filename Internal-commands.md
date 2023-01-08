@@ -5,7 +5,7 @@ Fix order in `package.json`
 
 Bump version:
 ```sh
-  npx lerna version 6.x.x --no-push --yes
+  npx lerna version 6.x.x --no-push --no-git-tag-version --yes
 ```
 
 Manual publish:
