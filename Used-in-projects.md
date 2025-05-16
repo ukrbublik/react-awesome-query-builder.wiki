@@ -1,6 +1,28 @@
+
+## [grafana](https://github.com/grafana/grafana)
+
+<img src="https://raw.githubusercontent.com/grafana/grafana/refs/heads/main/docs/logo-horizontal.png" height="80">
+
+***
+
+## [plasmic](https://github.com/plasmicapp/plasmic)
+
+<img src="https://camo.githubusercontent.com/e18689c4751a0450423b623f4017f0ff7ec20b4b56cc90386d97b44478141ef5/68747470733a2f2f737461746963312e706c61736d69632e6170702f6272616e642f323032332f6c6f676f2d63726f707065642e706e67" height="80">
+
+***
+
+
+## [unstract](https://github.com/Zipstack/unstract)
+
+<img src="https://github.com/Zipstack/unstract/blob/main/docs/assets/unstract_u_logo.png?raw=true" height="80">
+
+
+***
+
+
 ## [CVAT](https://github.com/openvinotoolkit/cvat)
 
-<img src="https://neovision.fr/wp-content/uploads/2021/05/CVAT-Logo-complet-768x212.png" width="80" />
+<img src="https://neovision.fr/wp-content/uploads/2021/05/CVAT-Logo-complet-768x212.png" height="80" />
 by Intel
 
 - PR: https://github.com/openvinotoolkit/cvat/pull/2871
